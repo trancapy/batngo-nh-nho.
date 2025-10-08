@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BAT NGO NHO NHO</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, rgb(192, 253, 255), lightblue);
+        font-family: 'Arial', sans-serif;
+    }
+
+    h1 {
+        color: white;
+        font-size: 40px;
+        text-shadow: 2px 2px 5px #7aabac;
+        display: none;
+        margin-top: 30px;
+        animation: fadeIn 1.2s ease-in-out;
+    }
+
+    button {
+        background-color: #14e7ff;
+        color: white;
+        font-size: 22px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+        box-shadow: 0 0 15px #000d47;
+    }
+
+    button:hover {
+        background-color: #6ec0ff;
+        transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+</style>
+</head>
+<body>
+
+    <button id="btn" onclick="showLove()">Bấm vào đây </button>
+    <h1 id="love">MÀY ĐÃ BỊ GAY</h1>
+
+    <script>
+        function showLove() {
+            document.getElementById("btn").style.display = "none"; // Ẩn nút
+            document.getElementById("love").style.display = "block"; // Hiện lời tỏ tình
+        }
+    </script>
+
+</body>
+</html>
